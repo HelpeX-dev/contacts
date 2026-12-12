@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Arnošt Dobrucký
+N:Arnošt;Dobrucký;;;
+TITLE:CEO
+ORG:HelpeX
+EMAIL;TYPE=INTERNET:arnost.dobrucky@helpex.dev
+TEL;TYPE=CELL:+421948085630
+URL:https://helpex.dev
+ADR;TYPE=WORK:;;626;Kajal;Trnavský kraj;;Slovakia
+UID:355a60c9-8a22-4f86-9fb3-eb6d0c217f88
+REV:20261212T123337Z
+END:VCARD
